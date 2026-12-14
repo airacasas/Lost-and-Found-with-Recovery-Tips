@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.cache
+
+# Build outputs
+bin/
+obj/
+Debug/
+Release/
+
+# Database files
+*.mdf
+*.ldf
+*.bak

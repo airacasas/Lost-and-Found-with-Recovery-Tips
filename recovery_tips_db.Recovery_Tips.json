@@ -1,0 +1,264 @@
+[{
+  "_id": {
+    "$oid": "6b1fa5cb29782e05d06e4ff6"
+  },
+  "Tip": "====Right after you notice the item is missing====",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa5f729782e05d06e4ff7"
+  },
+  "Tip": "- Retrace your steps: Go back through the places you visited and check pockets, bags, and seats.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa60729782e05d06e4ff8"
+  },
+  "Tip": "- Act quickly: Items are easiest to recover within the first 24 to 48 hours.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa60f29782e05d06e4ff9"
+  },
+  "Tip": "- Check the last place first: Start where you last had the item, then work backwards.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa61b29782e05d06e4ffa"
+  },
+  "Tip": "- Ask people you were with: A friend or coworker may have seen or picked it up.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa63129782e05d06e4ffb"
+  },
+  "Tip": "====Report it====",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa63f29782e05d06e4ffc"
+  },
+  "Tip": "- File a lost item report: Describe the type, color, brand, size, and any unique marks.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa64729782e05d06e4ffd"
+  },
+  "Tip": "- Add the date, time, and place: Say when and where you think you lost it.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa64f29782e05d06e4ffe"
+  },
+  "Tip": "- Include contact details: Add a phone number or email so staff can reach you.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa65a29782e05d06e4fff"
+  },
+  "Tip": "- Upload a photo: Attach a picture of the item or a similar one.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa66229782e05d06e5000"
+  },
+  "Tip": "- Provide identifying details: Mention serial numbers, engravings, or stickers only the owner would know.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa6f529782e05d06e5001"
+  },
+  "Tip": "====For specific items====",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa70829782e05d06e5002"
+  },
+  "Tip": "- Phone: Call it, use \"Find My Device\" or \"Find My iPhone\", and lock or erase it remotely if needed.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa71329782e05d06e5003"
+  },
+  "Tip": "- Wallet or bag: Contact your bank to block any cards inside.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa71b29782e05d06e5004"
+  },
+  "Tip": "- IDs and documents: Report the loss to the issuing agency and ask about replacement.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa72229782e05d06e5005"
+  },
+  "Tip": "- Keys: Tell your building admin and consider changing the locks.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa72829782e05d06e5006"
+  },
+  "Tip": "- Laptop or tablet: Change your passwords and use remote lock or wipe.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa76429782e05d06e5007"
+  },
+  "Tip": "====Prevent future losses====",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa77e29782e05d06e5008"
+  },
+  "Tip": "- Label your belongings: Add your name and contact info to bags and gadgets.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa7d629782e05d06e5009"
+  },
+  "Tip": "- Take photos and note serial numbers: Keep them for future reports.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa7e829782e05d06e500a"
+  },
+  "Tip": "- Use trackers: Put an AirTag or similar tracker on keys, wallets, and bags.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+},
+{
+  "_id": {
+    "$oid": "6b1fa7f329782e05d06e500b"
+  },
+  "Tip": "- Do a \"pocket check\" before leaving: Check for phone, wallet, keys, and bag.",
+  "DateCreated": {
+    "$date": {
+      "$numberLong": "-62135596800000"
+    }
+  },
+  "IsActive": true
+}]
